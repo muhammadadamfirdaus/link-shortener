@@ -66,7 +66,7 @@ jobs:
             # Install dependencies
             echo "📚 Installing dependencies..."
             rm -rf node_modules
-            NODE_OPTIONS="--max-old-space-size=1536" npm ci
+            NODE_OPTIONS="--max-old-space-size=1536" npm ci --ignore-scripts
 
             # Build — Turnstile's published always-pass TEST keys, not real secrets. Staging has no
             # domain (private on 127.0.0.1:3001, opened through an SSH tunnel), and a real Turnstile widget refuses to render on a

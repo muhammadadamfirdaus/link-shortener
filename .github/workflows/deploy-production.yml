@@ -67,7 +67,7 @@ jobs:
             # Install dependencies
             echo "📚 Installing dependencies..."
             rm -rf node_modules
-            NODE_OPTIONS="--max-old-space-size=1536" npm ci
+            NODE_OPTIONS="--max-old-space-size=1536" npm ci --ignore-scripts
 
             # Build — NEXT_PUBLIC_* vars are CI-injected at build time only, never in the server .env
             echo "🔨 Building..."
